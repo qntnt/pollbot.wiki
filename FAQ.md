@@ -17,7 +17,7 @@ Don't use pollbot. This is not a "ranked choice" question. Consider using Google
 
 Consider using pollbot.
 
-**Do you need consensus rankings of various options?
+**Do you need consensus rankings of various options?**
 
 Consider using pollbot.
 
