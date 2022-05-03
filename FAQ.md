@@ -1,23 +1,23 @@
 ### Should I use pollbot for my poll?
 
-**Do you need private votes?** 
+#### Do you need private votes?
 
 Consider using pollbot.
 
-**You don't need private votes and you need a yes/no answer?** 
+#### You don't need private votes and you need a yes/no answer?
 
 Don't use pollbot. Use a simple yes/no reaction or another bot to do a strawpoll.
 
-**Do you need single response multiple-choice questions?**
+#### Do you need single response multiple-choice questions?
 > (e.g. "strongly disagree"/"disagree"/"no preference"/"agree"/"strongly agree")
 
 Don't use pollbot. This is not a "ranked choice" question. Consider using Google Forms to collect this sort of qualitative data.
 
-**Are you conducting an election?**
+#### Are you conducting an election?
 
 Consider using pollbot.
 
-**Do you need consensus rankings of various options?**
+#### Do you need consensus rankings of various options?
 
 Consider using pollbot.
 
