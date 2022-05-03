@@ -9,4 +9,4 @@ Use the `/poll update` command. `/poll update poll_id:<id> closes_at:<ISO-format
 
 ### How can I reopen a poll that has already closed?
 
-Use the `/poll update` command. Just [change the time that the poll closes](#) to a new time in the future.
+Use the `/poll update` command. Just [change the time that the poll closes](#how-can-i-change-when-a-poll-closes) to a new time in the future.
