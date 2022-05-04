@@ -42,3 +42,9 @@ Use [Discord settings](https://discord.com/blog/slash-commands-permissions-disco
 ## How can I reopen a poll that has already closed?
 
 Use the `/poll update` command. Just [change the time that the poll closes](#how-can-i-change-when-a-poll-closes) to a new time in the future.
+
+## How do I read the Pairwise Comparison Matrix when I audit polls?
+
+Honestly, unless you are familiar with matrices, graphs, or some formal mathematics education, this matrix is probably not what you're looking for. You probably just want to inspect the `.csv` file that is DM'ed to you when you audit a poll. If you have an analytical background and are using this matrix to validate pollbot results, then please reach out to the [support Discord server](https://discord.gg/vb7un66cVc) for more information and discussion.
+
+The matrix is currently used by the pollbot dev to debug polls and identify errors when updating pollbot.
