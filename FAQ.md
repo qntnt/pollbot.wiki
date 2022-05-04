@@ -35,6 +35,10 @@ Use the `/poll update` command. `/poll update poll_id:<id> closes_at:<ISO-format
 > If you want to put in a simple date, without a timezone. The time will default to midnight of the previous day. For example, `2022-05-20` would close on May 19th at midnight UTC.
 > **ISO formatted dates are generally in UTC timezone, so be sure to adjust the time for your timezone.**
 
+## How can I restrict user permissions to pollbot commands?
+
+Use [Discord settings](https://discord.com/blog/slash-commands-permissions-discord-apps-bots) to set up pollbot on your server effectively. Make sure pollbot is added to any channels it's needed in. Then set up which users, roles, or channels that can use pollbot commands.
+
 ## How can I reopen a poll that has already closed?
 
 Use the `/poll update` command. Just [change the time that the poll closes](#how-can-i-change-when-a-poll-closes) to a new time in the future.
